@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Santhosh 👋
 
-<!--
-**santhosh758-Ai/santhosh758-Ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst | Finance & Business Analytics
 
-Here are some ideas to get you started:
+I'm learning data analytics and building practical projects using Python, Excel and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Skills
+- Python
+- Excel
+- SQL (Learning)
+- HTML, CSS and JavaScript
+- FastAPI
+- Data Analysis and Visualization
+
+### 💼 My Projects
+
+**FinSight AI – Finance & Data Analyst**
+
+- Financial data analysis
+- Revenue, expense and profit calculations
+- Interactive charts and dashboards
+- AI-powered business insights
+- Profit forecasting
+- PDF and CSV reports
+
+🔗 [View FinSight AI Project](https://github.com/santhosh758-Ai/FinSight-AI)
+
+### 🎯 Career Goal
+To become a skilled Data Analyst and build real-world data analytics projects.
+
+Thanks for visiting my profile!
